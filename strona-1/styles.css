@@ -635,3 +635,8 @@ svg { width: 1.2em; height: 1.2em; fill: none; stroke: currentColor; stroke-widt
   .splash__center { height: min(220px, 34vh); }
 }
 @media (prefers-reduced-motion: reduce) { .splash__stripes i { transition: none; } }
+/* iOS Safari: przyciski bez systemowego niebieskiego */
+button { color: inherit; font-family: inherit; -webkit-appearance: none; appearance: none; -webkit-tap-highlight-color: transparent; }
+.chip, .tab, .copy-link, .slide-arrow { color: var(--black); }
+.chip.is-active, .tab.is-active { color: var(--white); }
+a, summary { -webkit-tap-highlight-color: transparent; }
