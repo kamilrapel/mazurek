@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RKS Mazur Radzymin – propozycje strony</title>
+<link rel="icon" href="strona-1/assets/logo/mazur-herb.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..700&family=Space+Mono:wght@400;700&display=block" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{background:#fff;color:#0a0a0a;font-family:"Space Mono",ui-monospace,monospace;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.pick{min-height:100vh;min-height:100svh;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr;border-top:2px solid #0a0a0a}
+.top{grid-column:1/-1;display:flex;flex-direction:column;align-items:center;gap:18px;padding:clamp(28px,5vh,56px) 20px;border-bottom:2px solid #0a0a0a;text-align:center}
+.top img{height:clamp(84px,14vh,140px);width:auto}
+.top p{font-size:.85rem;letter-spacing:.08em;text-transform:uppercase}
+.opt{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:48px 24px;text-align:center;transition:background .3s,color .3s}
+.opt+.opt{border-left:2px solid #0a0a0a}
+.opt b{font-family:"Archivo",Arial,sans-serif;font-stretch:125%;font-weight:300;text-transform:uppercase;line-height:.95;letter-spacing:.04em;font-size:clamp(2.4rem,7vw,7rem)}
+.opt b span{display:block}
+.opt small{max-width:340px;font-size:.85rem;line-height:1.6}
+.opt i{font-style:normal;font-family:"Archivo",Arial,sans-serif;font-stretch:125%;text-transform:uppercase;font-size:.85rem;letter-spacing:.08em;border:1.5px solid currentColor;padding:12px 22px}
+.opt:hover,.opt:focus-visible{background:#0a0a0a;color:#fff;outline:none}
+@media (max-width:760px){.pick{grid-template-columns:1fr;grid-template-rows:auto 1fr 1fr}.opt+.opt{border-left:0;border-top:2px solid #0a0a0a}}
+</style>
+</head>
+<body>
+<main class="pick">
+  <div class="top">
+    <img src="strona-1/assets/logo/mazur-herb.svg" alt="Herb RKS Mazur Radzymin">
+    <p>RKS Mazur Radzymin / propozycje nowej strony</p>
+  </div>
+  <a class="opt" href="strona-1/index.html">
+    <b><span>Strona</span><span>1</span></b>
+    <small>Ekran powitalny z herbem, kafelki, zdjęcia, klasyczne menu.</small>
+    <i>Zobacz wersję 1 &rarr;</i>
+  </a>
+  <a class="opt" href="strona-2/index.html">
+    <b><span>Strona</span><span>2</span></b>
+    <small>Układ na liniach, szerokie napisy, pasek zakładek, przewijany pasek informacji.</small>
+    <i>Zobacz wersję 2 &rarr;</i>
+  </a>
+</main>
+</body>
+</html>
