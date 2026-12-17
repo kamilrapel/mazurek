@@ -920,6 +920,11 @@ h1, h2, h3 { overflow-wrap: break-word; hyphens: auto; }
   .tabs { display: grid; grid-template-columns: repeat(3, 1fr); width: 100%; }
   .tabs .tab { white-space: nowrap; font-size: .78rem; padding-left: 4px; padding-right: 4px; text-align: center; }
 }
+@media (max-width: 900px) {
+  /* X w otwartym menu nie wystaje pod pasek (Kam) */
+  .mmenu__bar { align-items: stretch; }
+  .mmenu__bar .tabbar__burger, .mmenu__bar .tabbar__home { height: auto; align-self: stretch; }
+}
 
 /* ---------- v2: bez szarości ---------- */
 :root { --grey-900: #0a0a0a; --grey-700: #0a0a0a; --grey-500: #0a0a0a; --grey-300: #0a0a0a; --grey-100: #ffffff; --draw: #0a0a0a; }
