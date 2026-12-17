@@ -773,13 +773,7 @@ h2 { font-size: clamp(1.7rem, 3.4vw, 2.8rem); }
 .foot__bottom a:hover { color: var(--black); }
 
 @media (max-width: 900px) {
-  .tabbar ul { display: flex; overflow-x: auto; scrollbar-width: none; }
-  .tabbar ul::-webkit-scrollbar { display: none; }
-  .tabbar li { flex: 1 0 auto; }
-  .tabbar__tab { padding: 13px 16px 11px; font-size: .95rem; }
-  .subnav ul { justify-content: flex-start; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
-  .subnav li { flex: none; }
-  .subnav a { padding: 10px 16px; font-size: .78rem; }
+  .tabbar ul, .subnav { display: none; }
   .score-strip { grid-template-columns: 1fr; }
   .score-strip .score-tile + .score-tile { border-left: 0; border-top: var(--line); }
   .team-row { grid-template-columns: 1fr 30px; gap: 6px 12px; }
@@ -838,6 +832,34 @@ h1, h2, h3 { overflow-wrap: break-word; hyphens: auto; }
 @media (min-width: 901px) { .foot__grid { grid-template-columns: clamp(200px, 19vw, 330px) repeat(5, 1fr); } }
 .foot__grid > a.foot__crest img { width: clamp(150px, 14.6vw, 260px); max-width: 100%; }
 @media (max-width: 900px) { .foot__grid > a.foot__crest img { width: 180px; } }
+
+/* hamburger na mobile (Kam) */
+.tabbar__current, .tabbar__burger { display: none; }
+.mmenu[hidden] { display: none !important; }
+@media (max-width: 900px) {
+  .tabbar__current { display: flex; align-items: center; flex: 1; padding: 0 18px; font-family: var(--display); font-stretch: var(--wide); text-transform: uppercase; font-size: 1.05rem; letter-spacing: .03em; }
+  .tabbar__burger { display: grid; place-content: center; gap: 6px; flex: none; width: 68px; height: 64px; padding: 0; border: 0; border-left: var(--line); background: var(--white); color: var(--black); cursor: pointer; }
+  .tabbar__burger i { display: block; width: 26px; height: 2px; background: currentColor; transition: transform .25s, opacity .25s; }
+  .tabbar__burger:hover { background: var(--black); color: var(--white); }
+  .tabbar__burger.is-open i:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+  .tabbar__burger.is-open i:nth-child(2) { opacity: 0; }
+  .tabbar__burger.is-open i:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+  .menu-open, .menu-open body { overflow: hidden; }
+  .mmenu { position: fixed; inset: 0; z-index: 200; background: var(--white); overflow-y: auto; display: block; }
+  .mmenu__bar { display: flex; height: 64px; border-bottom: var(--line); position: sticky; top: 0; background: var(--white); }
+  .mmenu__bar .tabbar__home { width: 68px; display: grid; place-items: center; border-right: var(--line); }
+  .mmenu__bar .tabbar__home img { width: 58%; }
+  .mmenu__sec { border-bottom: var(--line); }
+  .mmenu__head { display: block; padding: 18px 20px 16px; font-family: var(--display); font-stretch: var(--wide); text-transform: uppercase; font-size: 1.6rem; line-height: 1; letter-spacing: .02em; }
+  .mmenu__sec.is-active .mmenu__head, .mmenu__head:hover { background: var(--black); color: var(--white); }
+  .mmenu__sec ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--black); }
+  .mmenu__sec li:nth-child(even) { border-left: 1px solid var(--black); }
+  .mmenu__sec li:nth-child(n+3) { border-top: 1px solid var(--black); }
+  .mmenu__sec li a { display: block; padding: 13px 20px; font-family: var(--display); font-stretch: var(--wide); text-transform: uppercase; font-size: .78rem; letter-spacing: .05em; }
+  .mmenu__sec li a.is-active, .mmenu__sec li a:hover { background: var(--black); color: var(--white); }
+  .mmenu__shop { display: block; padding: 20px; background: var(--red); color: var(--white); font-family: var(--display); font-stretch: var(--wide); text-transform: uppercase; font-size: 1rem; letter-spacing: .04em; text-align: center; }
+}
+@media (max-width: 900px) { .mmenu__sec li:last-child:nth-child(odd) { grid-column: 1 / -1; } }
 
 /* ---------- v2: bez szarości ---------- */
 :root { --grey-900: #0a0a0a; --grey-700: #0a0a0a; --grey-500: #0a0a0a; --grey-300: #0a0a0a; --grey-100: #ffffff; --draw: #0a0a0a; }
